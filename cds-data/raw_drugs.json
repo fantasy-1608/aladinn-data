@@ -5390,5 +5390,53 @@
   {
     "ten": "Zafular",
     "hc": "Bezafibrat"
+  },
+  {
+    "ten": "Partamol Tab.",
+    "hc": "Paracetamol (acetaminophen)"
+  },
+  {
+    "ten": "Rhinex 0.05% [Nhỏ mũi]",
+    "hc": "Naphazolin"
+  },
+  {
+    "ten": "Seirato 10",
+    "hc": "Solifenacin succinate"
+  },
+  {
+    "ten": "Valbivi 1g",
+    "hc": "Vancomycin"
+  },
+  {
+    "ten": "Zobacta 3,375g",
+    "hc": "Piperacilin + tazobactam"
+  },
+  {
+    "ten": "Amisea",
+    "hc": "Silymarin"
+  },
+  {
+    "ten": "Clipoxid-300",
+    "hc": "Calci lactat"
+  },
+  {
+    "ten": "Degevic",
+    "hc": "Paracetamol + tramadol"
+  },
+  {
+    "ten": "Forair 250",
+    "hc": "Salmeterol + fluticason propionat"
+  },
+  {
+    "ten": "Meloxvaco 15",
+    "hc": "Meloxicam"
+  },
+  {
+    "ten": "Nicorandil DWP 2,5 mg",
+    "hc": "Nicorandil"
+  },
+  {
+    "ten": "Stanmece",
+    "hc": "Dioctahedral smectit"
   }
 ]
