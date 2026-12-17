@@ -5438,5 +5438,33 @@
   {
     "ten": "Stanmece",
     "hc": "Dioctahedral smectit"
+  },
+  {
+    "ten": "Ciprofloxacin IMP 200mg/100ml",
+    "hc": "Ciprofloxacin"
+  },
+  {
+    "ten": "Ibuhadi suspension",
+    "hc": "Ibuprofen"
+  },
+  {
+    "ten": "Zidovudine 10mg/ml",
+    "hc": "Zidovudine"
+  },
+  {
+    "ten": "Bisoprolol Plus DWP 5/12,5mg",
+    "hc": "Bisoprolol + hydroclorothiazid"
+  },
+  {
+    "ten": "Bơm tiêm insulin HTA sử dụng một lần 1ml",
+    "hc": "Bơm tiêm insulin các loại, các cỡ"
+  },
+  {
+    "ten": "Ciprofloxacin 0,3% [Nhỏ tai]",
+    "hc": "Ciprofloxacin"
+  },
+  {
+    "ten": "Dolutegravir tablets 50mg 50mg",
+    "hc": "Dolutegravir 50mg"
   }
 ]

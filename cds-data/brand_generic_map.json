@@ -10310,5 +10310,61 @@
     "dosage_form": "",
     "route": "",
     "is_primary": true
+  },
+  {
+    "brand_name": "ciprofloxacin imp 200mg/100ml",
+    "generic_name": "ciprofloxacin",
+    "strength_text": "",
+    "dosage_form": "",
+    "route": "",
+    "is_primary": true
+  },
+  {
+    "brand_name": "ibuhadi suspension",
+    "generic_name": "ibuprofen",
+    "strength_text": "",
+    "dosage_form": "",
+    "route": "",
+    "is_primary": true
+  },
+  {
+    "brand_name": "zidovudine 10mg/ml",
+    "generic_name": "zidovudine",
+    "strength_text": "",
+    "dosage_form": "",
+    "route": "",
+    "is_primary": true
+  },
+  {
+    "brand_name": "bisoprolol plus dwp 5/12,5mg",
+    "generic_name": "bisoprolol / hydroclorothiazid",
+    "strength_text": "",
+    "dosage_form": "",
+    "route": "",
+    "is_primary": true
+  },
+  {
+    "brand_name": "bơm tiêm insulin hta sử dụng một lần 1ml",
+    "generic_name": "bơm tiêm insulin các loại / các cỡ",
+    "strength_text": "",
+    "dosage_form": "",
+    "route": "",
+    "is_primary": true
+  },
+  {
+    "brand_name": "ciprofloxacin 0,3% [nhỏ tai]",
+    "generic_name": "ciprofloxacin",
+    "strength_text": "",
+    "dosage_form": "",
+    "route": "",
+    "is_primary": true
+  },
+  {
+    "brand_name": "dolutegravir tablets 50mg 50mg",
+    "generic_name": "dolutegravir",
+    "strength_text": "",
+    "dosage_form": "",
+    "route": "",
+    "is_primary": true
   }
 ]

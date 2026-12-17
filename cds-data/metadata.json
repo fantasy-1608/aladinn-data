@@ -1,19 +1,19 @@
 {
-    "ruleset_version": "2026-12-06-nhic-seed-90-rules",
+    "ruleset_version": "2026-12-17-nhic-seed-90-rules",
     "ruleset_source": "Checkmap Pipeline v1.0 + drug-lab hepatotoxicity expansion",
-    "last_updated": "2026-12-06T04:07:06.423Z",
-    "generation": 1796530026423,
-    "snapshot_sha256": "c7e403f635e9b43457e153197f0c6624ad60b9e0b8285e24f1dbb8756202ff81",
+    "last_updated": "2026-12-17T15:38:51.010Z",
+    "generation": 1797521931010,
+    "snapshot_sha256": "d5e7ed84061233fa620f7c7b1eb4e0c30a8a5257815ed7cc012ada155e6f5f0f",
     "files": {
         "drug_generic.json": {
-            "sha256": "01b4e68fe68086a158fc2ccd9368ac5e9d9e51f10e9004b55b505f70cd3c4185",
-            "count": 681,
-            "bytes": 162002
+            "sha256": "b0c89fed33f3cb3a26950fc8d5a86fbd331c66d0c34311f139bd115219e57e85",
+            "count": 682,
+            "bytes": 162198
         },
         "brand_generic_map.json": {
-            "sha256": "8b0e8abad9cf7f94aaf39cd13b3ad665968656f98e7629515762ed61be898898",
-            "count": 1289,
-            "bytes": 235800
+            "sha256": "a2802f35e52c063430c8af2e398a13bcf586d6bc5de2086382b00d9f1f291ff7",
+            "count": 1296,
+            "bytes": 237133
         },
         "condition_group_icd_map.json": {
             "sha256": "652f0f4e965ae4f55b8bffae1168c38b2c5d2dfe045b80c4e8e9fa248c94bc3f",
